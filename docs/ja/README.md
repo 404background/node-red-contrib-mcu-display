@@ -8,6 +8,12 @@ English: [README.md](../../README.md)
 
 状況：Moddable のシミュレータで模擬ディスプレイを使ってテストし、Moddable SDK 7.2.1 / ESP-IDF 5.5.1 で ESP32 / XIAO ESP32S3 / XIAO ESP32C3 向けのビルドを確認しています。実機では XIAO ESP32C3 で表示を確認しました（設定ノードで SDA / SCL を 6 / 7 にします）。
 
+## デモ
+
+[![mcu-display ノードのデモ](https://img.youtube.com/vi/LsdKLy3-78w/maxresdefault.jpg)](https://youtu.be/LsdKLy3-78w)
+
+ブログの記事: [日本語](https://404background.com/program/node-red-mcu-display/) | [English](https://404background.com/en/programming/en-node-red-mcu-display/)
+
 ## インストール
 
 ```sh

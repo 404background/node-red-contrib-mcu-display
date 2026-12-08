@@ -7,6 +7,12 @@ Shows text and symbols from the flow on an **SSD1306** or **SSD1315** OLED displ
 
 Status: tested in the Moddable simulator with an emulated display and built for ESP32 / XIAO ESP32S3 / XIAO ESP32C3 with Moddable SDK 7.2.1 / ESP-IDF 5.5.1. Shown on hardware with a XIAO ESP32C3 (set SDA / SCL to 6 / 7 in the config node).
 
+## Demo
+
+[![mcu-display node demo](https://img.youtube.com/vi/LsdKLy3-78w/maxresdefault.jpg)](https://youtu.be/LsdKLy3-78w)
+
+Blog article: [English](https://404background.com/en/programming/en-node-red-mcu-display/) | [日本語](https://404background.com/program/node-red-mcu-display/)
+
 ## Install
 
 ```sh
